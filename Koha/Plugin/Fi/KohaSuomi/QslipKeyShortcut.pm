@@ -39,7 +39,7 @@ sub get_localized_metadata {
         $description = "Alt+P tulostaa Päivän lainat -kuitin (QSLIP) lainaussivulla. (Paikalliskannat)";
     } else {
         $name = "IntranetUserJS: Quick slip keyboard shortcut";
-        $description = "Alt+P prints a quick slip (today's checkouts)/QSLIP) on the checkout page. (Local databases)";
+        $description = "Alt+P prints a quick slip (today's checkouts/QSLIP) on the checkout page. (Local databases)";
     }
     return ($name, $description);
 }
